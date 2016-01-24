@@ -66,3 +66,73 @@ Again we see that there are some small differences between the wonder (56 to 60 
 We can also see that there is approximately a difference of 7-8 points between an average player and a winning player. Indeed as seen in the previous analysis, 58 points is a good game, and probably a winning game.
 
 We can also see that some time a robot with with as little a 32 points (olympia B), but this is probably a game with very bad players. For the other wonders, a minimum number of 40 points was at least necessary to win a game. 
+
+In order to understand the difference between the number of points when playing a game and the number of points to win a game, here are two graphs:
+* The distribution of the number points realized by the different players. 
+* The probability of winning according to the number of points realized.
+
+[[images/hist_points_3players.png|height=300px]]
+[[images/prob_points_3players.png|height=300px]]
+
+* We are facing Gaussian distribution (after all we are using random robots weights)
+* If all players have the same skills, then each one of them has a 33% probability of winning. This limits is indicated on the graph.
+* We can see that we need at least 52 points to have an 'above average' probability to win the game. This confirm the finding in the "Number of points" analysis.
+
+## Winning strategy
+Another question I often ask myself, is what is 'the best' strategy to win the game. The answer is simple: adapt yourself. But can we use the simulation to learn a bit more about the winners ?
+
+### Resources
+Can you win a game without any resources? Is it better to have a lots of resources? or to buy from your neighbors?
+
+First let's look at the distribution of brown cards belonging to a player at the end of the game.  
+[[images/hist_brown_3p.png|height=300px]]
+[[images/prob_brown_3p.png|height=300px]]
+* The robot never got more than 6 Brown cards (this is already a lot)
+* Using 0 brown card do not prevent you to win, but this is highly unlikely.
+* Using 5 or more brown card do not help.
+* The optimum seems to be between 2 and 4 brown cards 
+* Note that some wonder have an additional resource, this is not shown in this graph. So ideally the same analysis should be done depending on the wonder for instance. 
+
+Then let's look at the distribution of grey cards belonging to a player at the end of the game.  
+[[images/hist_grey_3p.png|height=300px]]
+[[images/prob_grey_3p.png|height=300px]]
+* The robot never got more than 3 Grey cards (logical)
+* Not only is it possible to win a game without grey cards, but this is actually a good strategy.
+* Getting 2 or more grey cards seems to reduce your probability of winning.
+
+### Blue cards
+Can you ignore blue cards and still win the game?
+
+The graph bellow shown the number of points realized by blue cards, not the number of blue card.
+
+[[images/hist_blue_3p.png|height=300px]]
+[[images/prob_blue_3p.png|height=300px]]
+
+* The distribution of point is a Gaussian with a mean around 20 points. Note that the Gaussian is very flat.
+* There is no clear indication that blue cards are needed to win a game, except for the (not very probable case) where more than 30 points are realized with blue cards.
+* Getting at least 5 points using blue cards, helps to win.
+* There is a peak at 6, 8, 14/15, 18 and 23-25 that are better than the rest. I suppose this correspond to a certain combination of blue cards that are particularly benefit. If the 6, 8, 14/15 is easy to guess (who is 6 or 8 points?), the other peak should need a deeper analysis of the exact cards chosen to have a better explanation.
+
+### Green cards
+What about science? Is this a good or bad strategy? I don't like them so much because it can be very dangerous to play science, but I have win a few game using them.
+
+The graph bellow shown the number of points realized by green cards. Due to the fact that not all values are possible, this makes it a be more difficult to read than the other graphs.
+
+[[images/hist_green_3p.png|height=300px]]
+[[images/prob_green_3p.png|height=300px]]
+
+* Not playing green cards seems to be a good strategy, but playing a lots of green cards (25 points or more) also. So either don't go green, or go full speed on it.
+* I was expecting peaks around 10 and 26 points, but actually the robots has tried all combination more or less with the same probability. 
+* The following combinations have positive probability: 5 of the same kind (25 points), 2 family (26 point). Adding a card to 2 family is good, but if you want to add one more, then add the same type again to get five of the same kind. Note that 5 of the same kind is only possible using a purple or babylon. 
+
+### Red cards
+Red cards is always complicated, because it highly depends on your neighbors. Going into a war race is the best way to loose a game.
+
+The graph bellow shown the number of points realized by red cards not the actually number of red cards purchased by the player.
+
+[[images/hist_red_3p.png|height=300px]]
+[[images/prob_red_3p.png|height=300px]]
+
+* You can win without red cards, but this is quite unlikely (remember we are in a 3 players games)
+* If you go to war, go and win age 2 and 3, both side. 15 or more war points is the strategy to follow to increase the probability of winning. The important part is to win the last ages (10 points) and possibly something before also. 
+* Interestingly, not going to war seems to be so bad the in the special case of -1 points of war, the robot NEVER managed to win a game in this case.
