@@ -1,13 +1,13 @@
-This page describe some of the findings and observation make after letting a random population of robot players play against each other.
+This page describe some of the findings and observation make after letting a random population of AI players play against each other Seven Wonder.
 
-Note: Many of the observation of this page are probably valid also for 'Human' players, however it is difficult to guess if the fact of using robot players is introducing bias in the results. 
+Note: Many of the observation of this page are probably valid also for 'Human' players, however it is difficult to guess if the fact of using AI players is introducing bias in the results. 
 
 ## Summary of the test conditions.
 * 3 players game
-* More than 3500 games were played by the robots
-* Each time a new game is started, an new robot is created. This means that we are looking at a very heterogeneous population of players. Including very bad players.
-* The robot do not know how to play the following wonders so they are not present in those results: halikarnassus (A and B side), olympia A side, babylon B side.
-* The robot had no special algorithm for rhodos B side and gizah B side, so the result may be under the evaluated for those 2 wonders.
+* More than 3500 games were played by the AI 
+* Each time a new game is started, an new AI is created. This means that we are looking at a very heterogeneous population of players. Including very bad players.
+* The AI do not know how to play the following wonders so they are not present in those results: halikarnassus (A and B side), olympia A side, babylon B side.
+* The AI had no special algorithm for rhodos B side and gizah B side, so the result may be under the evaluated for those 2 wonders.
 
 ## Number of points
 One of the question I always asked myself while playing seven wonder, is what is a 'good' game. How many points should I do to consider the play as a good game, even if I'm not the winner.
@@ -162,3 +162,36 @@ Purple cards are easy, if they bring points, buy them. The difficulties is that 
 * The more points you do with purple cards, the better.
 * The Gaussian distribution (ignoring the peak at zero) shows that you are probably going to get some purple cards, and that you are probably going to get 6-8 points out of them. 
 * The other alternative is that you don't get any purple, and this do not help you to win.
+
+## Wonders
+What about the wonders? are the all equivalent? I always feel that some wonder are more difficult to play than others, more challenging. Is this a human feeling or does the AI has the same issue.
+
+|  wonder | olympia B | babylon A | rhodos A | rhodos B | alexandria A | alexandria B | ephesos A | ephesos B | gizah A | gizah B |
+|:-------:|:---------:|:---------:|:--------:|:--------:|:------------:|:------------:|:---------:|:---------:|:-------:|:-------:|
+| win | 41%       | 28%       | 27%      | 39%      | 23%          | 41%          | 25%       | 35%       | 38%     | 35%     |
+
+As we are in a 3 players game, if all wonders were equivalent, they would all have a probability of 33% to win the game. This is obviously not the case. 
+* This may indicates that some wonder are easier to win with, it may also indicate that the AI do not know how to play some of the wonders. This however probably indicated how a beginner user will feel when facing the wonders.
+* The easier to win with are olympia B, alexandria B, rhodos B and gizah A
+* The most difficult to win with is alexandria A, ephesos A and babylon A
+* It is interesting to note that except for the case of gizah, the B side seems to be always easier to win with.
+* The difference can be quite spectacular. Alexandria B side has nearly twice a much chance to win than the A side. This can be explained that getting free resource only at age 2 is much less valuable than the additional 3 victory points of the A side. Especially in a 3 players games where resources are quite sparse. 
+
+A details comparison of which wonder win when playing against each other can be found bellow. The table can be read the following way: If the number if above 50%, then then wonder of the row, has a higher probability of winning than the wonder of the column when playing in the same game.
+
+When olympia B is playing against babylon A, its player has an additional probability of 16% of winning the game. 
+
+| looser    winner | olympia B | babylon A | rhodos A | rhodos B | alexandria A | alexandria B | ephesos A | ephesos B | gizah A | gizah B |
+|:-----------------------:|:---------:|:---------:|:--------:|:--------:|:------------:|:------------:|:---------:|:---------:|:-------:|:-------:|
+|        olympia B        |           |    66%    |    59%   |    51%   |      67%     |      49%     |    66%    |    52%    |   54%   |   55%   |
+|        babylon A        |    34%    |           |    55%   |    35%   |      57%     |      37%     |    56%    |    43%    |   36%   |   51%   |
+|         rhodos A        |    41%    |    45%    |          |          |      51%     |      38%     |    47%    |    50%    |   38%   |   33%   |
+|         rhodos B        |    49%    |    65%    |          |          |      68%     |      46%     |    67%    |    55%    |   48%   |   53%   |
+|       alexandria A      |    33%    |    43%    |    49%   |    32%   |              |              |    44%    |    36%    |   23%   |   34%   |
+|       alexandria B      |    51%    |    63%    |    62%   |    54%   |              |              |    69%    |    55%    |   57%   |   57%   |
+|        ephesos A        |    34%    |    44%    |    53%   |    33%   |      56%     |      31%     |           |           |   38%   |   42%   |
+|        ephesos B        |    48%    |    57%    |    50%   |    45%   |      64%     |      45%     |           |           |   56%   |   57%   |
+|         gizah A         |    46%    |    64%    |    62%   |    52%   |      77%     |      43%     |    62%    |    44%    |         |         |
+|         gizah B         |    45%    |    49%    |    67%   |    47%   |      66%     |      43%     |    58%    |    43%    |         |         |
+
+* If you are playing alexandria A in a game against gizah A and rhodos_B, you will have to be a very good player to be able to win the game. 
