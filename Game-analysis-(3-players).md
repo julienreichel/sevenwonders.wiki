@@ -41,7 +41,7 @@ There is little difference between the wonders in terms of average points
 * Minimum average points is 49 (babylon A, rhodos A, gizah A)
 * Maximum average points is 52 (ephesos B)
 * We had some very bad players (16 points). Remember that a user that would trash all cards would get 19 - 6 = 13 points. 
-* We had some very good (or very lucky) players (82 points with olympia A). My own personal records is 66 points. Details of this particular game can be found bellow:
+* We had some very good (or very lucky) players (82 points with olympia B). My own personal records is 66 points. Details of this particular game can be found bellow:
 
 The standard deviation is between 7.6 (alexandira A) and 8.8 (alexandira B, ephesos B, olympia B).
 * Except for gizah, the B side seems to always have a larger standard deviation than the A side. This would go into the direction that the skill of the players has more importance for B side than for A side.
