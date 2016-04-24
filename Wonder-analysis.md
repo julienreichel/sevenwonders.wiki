@@ -77,4 +77,5 @@ In addition to the average number of points made by each wonder, the graphs bell
 [[images/hist_points_3p.png|height=250px]]
 [[images/hist_points_7p.png|height=250px]]
 
-The distribution is not exactly Gaussian, but this is probably caused by the number of sample (1000 games) being too low. It is over clear that there is a clear difference between the various distributions.
+* The distribution is not exactly Gaussian, but this is probably caused by the number of sample (1000 games) being too low. 
+* It is however clear that there is a difference between the various distributions.
