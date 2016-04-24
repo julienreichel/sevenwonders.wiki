@@ -45,6 +45,7 @@ The table bellow shows the percentage of times a player with the given wonder is
 ### Average number of points
 
 The table bellow shows the number of points for each wonder.
+
 |                 | 3 Players | 4 Players | 5 Players | 6 Players | 7 Players |
 |-----------------|-----------|-----------|-----------|-----------|-----------|
 | babylon A       | 47.5      | 46.7      | 47.3      | 48.1      | 45.9      |
