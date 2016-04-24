@@ -71,3 +71,10 @@ The table bellow shows the number of points for each wonder.
 * Comparing this table with the initial test for 3 players shown in [Game analysis (3 players)], we can see that the difference between the wonders is higher in this experiments. 
   * This can be explained that we are now using trained players and thus the results are less random. For most wonder the average number of points has been increased. This tends to show that indeed this experiments is done with 'better' players than the random ones used in the previous test.
   * The only exception is Babylon A side, which can lead to the observation that the AI do not know well how to play this specific wonder. Also remember that the standard deviation was 7.9, meaning that the difference is not really significant. 
+
+In addition to the average number of points made by each wonder, the graphs bellow shows the distribution of the points for 3 wonders for the 3 and the 7 players scenario. 
+
+[[images/hist_points_3p.png|height=220px]]
+[[images/prob_points_7p.png|height=220px]]
+
+The distribution is not exactly Gaussian, but this is probably caused by the number of sample (1000 games) being too low. It is over clear that there is a clear difference between the various distributions.
